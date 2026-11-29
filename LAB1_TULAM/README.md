@@ -3,7 +3,7 @@
 Sinh viên thực hiện: Ngô Ngọc Bảo Châu
 MSSV: 1150080044
 Lớp: K11_THMT
-Video Demo:(https://youtu.be/dqJt8SXPmJk)
+Video Demo:https://youtu.be/dqJt8SXPmJk
   Môi trường & Công nghệ
 Ngôn ngữ & Giao diện: Java (OpenJDK 17), Java Swing
 Quản lý dự án: Apache Maven (`pom.xml`), Apache NetBeans
@@ -19,4 +19,10 @@ Dự án xây dựng ứng dụng desktop bằng **Java Swing** (quản lý bằ
   * *Frequency Analysis:* Thống kê số lần và tần suất xuất hiện của các chữ cái.
   * *Known Plaintext (Vigenère):* Dò ngược khóa từ cặp bản rõ – bản mã đã biết.
 * **Menu điều hướng trung tâm (`frm_Menu`):** Mở độc lập từng form chức năng mà không làm tắt chương trình chính.
+  ## Cấu trúc thư mục
+```text
+├── LAB1_TuLam/                               # Thư mục dự án Maven (pom.xml, src/main/java/week_01/)
+├── LAB1_MaHoaCoDien.sql                      # Script tạo database, bảng dbo.history và câu truy vấn kiểm tra
+├── BaoCao_LAB1_1150080044_NgoNgocBaoChau.docx # Báo cáo kết quả kiểm thử và hình ảnh minh họa
+└── 1150080044_NgoNgocBaoChau_LAB1.zip        # Gói bài nộp nén đầy đủ
 
